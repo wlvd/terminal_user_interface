@@ -1,10 +1,12 @@
 Screen {
     layout: horizontal;
+    background: black;
 }
 
 *{
     padding: 0;
     margin: 0;
+    background:black;
 }
 
 #left {
@@ -19,17 +21,18 @@ Screen {
     layout: vertical;
 }
 
-#top {
+#log {
     height: 1fr;
     border: round green;
 }
 
-#bottom {
+#preview {
     height: 15;
     border: round blue;
 }
 
-#down{
+#input{
     height: 3;
+    padding-left: 1;
     border: round green;
 }
